@@ -7,7 +7,11 @@ ed [g]/s/pattern/replacement/[g]  #[全局]替换/匹配块/替换块[同行多�
 
 ## 1.2 sed
 sed "/^\s*$/d" filename           #删除文件中的空行（包括空白字符的行）
+sed -i /xxxx/d ./*.txt            #要删除符合条件的行
 
+sed -i /7777/a77777 ./test.txt    #/a在下一行添加
+sed -i /8888/i88888 ./test.txt    #/i在上一行添加
+sed 's/,/\n/g' ./test.txt         #, -> next line
 ***
 
 # 2.awk
