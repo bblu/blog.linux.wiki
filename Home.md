@@ -6,6 +6,7 @@ ed [g]/regular/d filename         #[全局]删除/匹配行/
 ed [g]/s/pattern/replacement/[g]  #[全局]替换/匹配块/替换块[同行多次匹配]
 
 ## 1.2 sed
+sed -n 7p 1.txt                   #输出第7行
 sed "/^\s*$/d" filename           #删除文件中的空行（包括空白字符的行）
 sed -i /xxxx/d ./*.txt            #要删除符合条件的行
 
